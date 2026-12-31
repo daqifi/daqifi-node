@@ -20,6 +20,9 @@ Then start Node-RED again.
 
 Add the node to a flow and set the host name or address of the Nyquist, the sample rate, and the analog inputs to stream.
 
+Use a Nyquist that is idle, with SD logging off and no other program streaming from it. The node starts its own stream when
+the flow starts, which would interrupt a recording or a stream that is already running.
+
 ## License
 
 [MIT](https://github.com/daqifi/daqifi-node/blob/main/LICENSE)

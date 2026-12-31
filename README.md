@@ -20,6 +20,9 @@ npm install daqifi
 
 ## Read an input
 
+> **Use a Nyquist that is idle**, with SD logging off and no other program streaming from it. The code sets the inputs of the
+> whole board and stops its stream at the end, so it would interrupt a recording or a stream that is already running.
+
 Replace the address with the one of your Nyquist. The port is 9760 unless you changed it.
 
 ```typescript
@@ -62,4 +65,4 @@ The package has a Node-RED node that streams the inputs you choose. [Its README]
 
 ---
 
-Made by [DAQiFi](https://daqifi.com/) · [Contact](https://daqifi.com/contact) · [MIT license](LICENSE)
+Made by [DAQiFi](https://daqifi.com/) · [Contact](https://daqifi.com/contact-us/) · [MIT license](LICENSE)
